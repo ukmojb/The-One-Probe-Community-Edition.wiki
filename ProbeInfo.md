@@ -29,6 +29,6 @@ Additional text displayed when the player is looking at a block and the player i
 
 `AddProbeInfo.addDimensionModeText(IBlockState blockState, String text, int dimension);`
 
-#### example
+### Example
 
 AddProbeInfo.addProbeDimensionModeText(ProbeMode.getDEBUG(), <blockstate:minecraft:log>, "www", 0);
