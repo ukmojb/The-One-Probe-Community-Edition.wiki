@@ -4,7 +4,7 @@
 ## Importing the package
 `import mods.topce.ProbeMode;`
 
-### ZenGetter
+## ZenGetter
 
 @1.1.7
 
