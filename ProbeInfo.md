@@ -4,7 +4,7 @@ Add the displayed information to top
 ## Importing the package
 `import mods.topce.AddProbeInfo;`
 
-### ZenMethods
+## ZenMethods
 @1.1.7
 
 Additional text displayed when the player looks at a block
@@ -29,6 +29,6 @@ Additional text displayed when the player is looking at a block and the player i
 
 `AddProbeInfo.addDimensionModeText(IBlockState blockState, String text, int dimension);`
 
-### Example
+## Example
 
 AddProbeInfo.addProbeDimensionModeText(ProbeMode.getDEBUG(), <blockstate:minecraft:log>, "www", 0);
