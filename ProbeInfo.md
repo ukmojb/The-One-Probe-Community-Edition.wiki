@@ -21,10 +21,14 @@ Additional text displayed when the player is looking at a block and the top is i
 
 Additional text displayed when the player is looking at a block and the top is in a mode and the player is in a world
 
-`AddProbeInfo.addProbeDimensionModeText(ProbeMode mode, IBlockState blockState, String text, int world);`
+`AddProbeInfo.addProbeDimensionModeText(ProbeMode mode, IBlockState blockState, String text, int dimension);`
 
 @1.1.8
 
 Additional text displayed when the player is looking at a block and the player is in a world
 
-`AddProbeInfo.addDimensionModeText(IBlockState blockState, String text, int world);`
+`AddProbeInfo.addDimensionModeText(IBlockState blockState, String text, int dimension);`
+
+#### example
+
+AddProbeInfo.addProbeDimensionModeText(ProbeMode.getDEBUG(), <blockstate:minecraft:log>, "www", 0);
