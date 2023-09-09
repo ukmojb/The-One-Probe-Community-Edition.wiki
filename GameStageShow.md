@@ -4,7 +4,7 @@ The display of top features is determined by the gamestage the player has
 ## Importing the package
 `import mods.topce.GameStageShow;`
 
-### ZenMethods
+## ZenMethods
 
 @1.1.7
 
